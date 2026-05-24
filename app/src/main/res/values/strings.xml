@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SplitView</string>
+    <string name="app_subtitle">Choose two apps, adjust the divider, and open them in Android split screen.</string>
+    <string name="loading_apps">Loading apps</string>
+    <string name="retry">Retry</string>
+    <string name="launch_split_view">Open split view</string>
+    <string name="split_ratio">Split balance: %1$d%%</string>
+    <string name="primary_pane">First view</string>
+    <string name="secondary_pane">Second view</string>
+    <string name="select_first_app">Choose first app</string>
+    <string name="select_second_app">Choose second app</string>
+    <string name="no_app_selected">No app selected</string>
+    <string name="tap_to_choose">Tap to choose an app</string>
+    <string name="move_divider">Move divider</string>
+    <string name="choose_primary_app">Choose first app</string>
+    <string name="choose_secondary_app">Choose second app</string>
+    <string name="close">Close</string>
+    <string name="search_apps">Search apps</string>
+    <string name="no_matching_apps">No matching apps</string>
+    <string name="app_initial_fallback">A</string>
+    <string name="launch_started">Split view launch started</string>
+    <string name="error_loading_apps">Unable to load installed apps.</string>
+    <string name="error_missing_primary">Choose the first app.</string>
+    <string name="error_missing_secondary">Choose the second app.</string>
+    <string name="error_app_unavailable">One selected app is not available.</string>
+    <string name="error_launch_failed">Unable to open split view on this device.</string>
+</resources>

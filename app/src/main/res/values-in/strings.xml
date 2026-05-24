@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SplitView</string>
+    <string name="app_subtitle">Pilih dua aplikasi, atur pembatas, lalu buka dalam layar terbagi Android.</string>
+    <string name="loading_apps">Memuat aplikasi</string>
+    <string name="retry">Coba lagi</string>
+    <string name="launch_split_view">Buka layar terbagi</string>
+    <string name="split_ratio">Rasio pembagian: %1$d%%</string>
+    <string name="primary_pane">Tampilan pertama</string>
+    <string name="secondary_pane">Tampilan kedua</string>
+    <string name="select_first_app">Pilih aplikasi pertama</string>
+    <string name="select_second_app">Pilih aplikasi kedua</string>
+    <string name="no_app_selected">Belum ada aplikasi dipilih</string>
+    <string name="tap_to_choose">Ketuk untuk memilih aplikasi</string>
+    <string name="move_divider">Pindahkan pembatas</string>
+    <string name="choose_primary_app">Pilih aplikasi pertama</string>
+    <string name="choose_secondary_app">Pilih aplikasi kedua</string>
+    <string name="close">Tutup</string>
+    <string name="search_apps">Cari aplikasi</string>
+    <string name="no_matching_apps">Tidak ada aplikasi yang cocok</string>
+    <string name="app_initial_fallback">A</string>
+    <string name="launch_started">Peluncuran layar terbagi dimulai</string>
+    <string name="error_loading_apps">Tidak dapat memuat aplikasi terpasang.</string>
+    <string name="error_missing_primary">Pilih aplikasi pertama.</string>
+    <string name="error_missing_secondary">Pilih aplikasi kedua.</string>
+    <string name="error_app_unavailable">Salah satu aplikasi tidak tersedia.</string>
+    <string name="error_launch_failed">Tidak dapat membuka layar terbagi di perangkat ini.</string>
+</resources>

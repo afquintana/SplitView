@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SplitView</string>
+    <string name="app_subtitle">दो ऐप चुनें, विभाजक समायोजित करें, और उन्हें Android split screen में खोलें।</string>
+    <string name="loading_apps">ऐप लोड हो रहे हैं</string>
+    <string name="retry">फिर से कोशिश करें</string>
+    <string name="launch_split_view">Split view खोलें</string>
+    <string name="split_ratio">विभाजन संतुलन: %1$d%%</string>
+    <string name="primary_pane">पहला दृश्य</string>
+    <string name="secondary_pane">दूसरा दृश्य</string>
+    <string name="select_first_app">पहला ऐप चुनें</string>
+    <string name="select_second_app">दूसरा ऐप चुनें</string>
+    <string name="no_app_selected">कोई ऐप चयनित नहीं</string>
+    <string name="tap_to_choose">ऐप चुनने के लिए टैप करें</string>
+    <string name="move_divider">विभाजक ले जाएं</string>
+    <string name="choose_primary_app">पहला ऐप चुनें</string>
+    <string name="choose_secondary_app">दूसरा ऐप चुनें</string>
+    <string name="close">बंद करें</string>
+    <string name="search_apps">ऐप खोजें</string>
+    <string name="no_matching_apps">कोई मेल खाता ऐप नहीं</string>
+    <string name="app_initial_fallback">A</string>
+    <string name="launch_started">Split view शुरू किया गया</string>
+    <string name="error_loading_apps">इंस्टॉल किए गए ऐप लोड नहीं हो सके।</string>
+    <string name="error_missing_primary">पहला ऐप चुनें।</string>
+    <string name="error_missing_secondary">दूसरा ऐप चुनें।</string>
+    <string name="error_app_unavailable">चयनित ऐप उपलब्ध नहीं है।</string>
+    <string name="error_launch_failed">इस डिवाइस पर split view नहीं खुल सका।</string>
+</resources>

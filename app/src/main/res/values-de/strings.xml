@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SplitView</string>
+    <string name="app_subtitle">Wähle zwei Apps, passe die Trennlinie an und öffne sie im Android-Splitscreen.</string>
+    <string name="loading_apps">Apps werden geladen</string>
+    <string name="retry">Erneut versuchen</string>
+    <string name="launch_split_view">Splitscreen öffnen</string>
+    <string name="split_ratio">Aufteilung: %1$d%%</string>
+    <string name="primary_pane">Erste Ansicht</string>
+    <string name="secondary_pane">Zweite Ansicht</string>
+    <string name="select_first_app">Erste App wählen</string>
+    <string name="select_second_app">Zweite App wählen</string>
+    <string name="no_app_selected">Keine App ausgewählt</string>
+    <string name="tap_to_choose">Tippen, um eine App zu wählen</string>
+    <string name="move_divider">Trennlinie bewegen</string>
+    <string name="choose_primary_app">Erste App wählen</string>
+    <string name="choose_secondary_app">Zweite App wählen</string>
+    <string name="close">Schließen</string>
+    <string name="search_apps">Apps suchen</string>
+    <string name="no_matching_apps">Keine passenden Apps</string>
+    <string name="app_initial_fallback">A</string>
+    <string name="launch_started">Splitscreen-Start begonnen</string>
+    <string name="error_loading_apps">Installierte Apps konnten nicht geladen werden.</string>
+    <string name="error_missing_primary">Wähle die erste App.</string>
+    <string name="error_missing_secondary">Wähle die zweite App.</string>
+    <string name="error_app_unavailable">Eine ausgewählte App ist nicht verfügbar.</string>
+    <string name="error_launch_failed">Splitscreen konnte auf diesem Gerät nicht geöffnet werden.</string>
+</resources>

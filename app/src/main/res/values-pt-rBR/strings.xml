@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SplitView</string>
+    <string name="app_subtitle">Escolha dois apps, ajuste o divisor e abra-os na tela dividida do Android.</string>
+    <string name="loading_apps">Carregando apps</string>
+    <string name="retry">Tentar novamente</string>
+    <string name="launch_split_view">Abrir tela dividida</string>
+    <string name="split_ratio">Divisão: %1$d%%</string>
+    <string name="primary_pane">Primeira vista</string>
+    <string name="secondary_pane">Segunda vista</string>
+    <string name="select_first_app">Escolher primeiro app</string>
+    <string name="select_second_app">Escolher segundo app</string>
+    <string name="no_app_selected">Nenhum app selecionado</string>
+    <string name="tap_to_choose">Toque para escolher um app</string>
+    <string name="move_divider">Mover divisor</string>
+    <string name="choose_primary_app">Escolher primeiro app</string>
+    <string name="choose_secondary_app">Escolher segundo app</string>
+    <string name="close">Fechar</string>
+    <string name="search_apps">Buscar apps</string>
+    <string name="no_matching_apps">Nenhum app encontrado</string>
+    <string name="app_initial_fallback">A</string>
+    <string name="launch_started">Abertura em tela dividida iniciada</string>
+    <string name="error_loading_apps">Não foi possível carregar os apps instalados.</string>
+    <string name="error_missing_primary">Escolha o primeiro app.</string>
+    <string name="error_missing_secondary">Escolha o segundo app.</string>
+    <string name="error_app_unavailable">Um app selecionado não está disponível.</string>
+    <string name="error_launch_failed">Não foi possível abrir a tela dividida neste dispositivo.</string>
+</resources>

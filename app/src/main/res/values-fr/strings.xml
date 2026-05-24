@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SplitView</string>
+    <string name="app_subtitle">Choisissez deux applications, ajustez le séparateur et ouvrez-les en écran partagé Android.</string>
+    <string name="loading_apps">Chargement des applications</string>
+    <string name="retry">Réessayer</string>
+    <string name="launch_split_view">Ouvrir en écran partagé</string>
+    <string name="split_ratio">Équilibre de division : %1$d%%</string>
+    <string name="primary_pane">Première vue</string>
+    <string name="secondary_pane">Deuxième vue</string>
+    <string name="select_first_app">Choisir la première app</string>
+    <string name="select_second_app">Choisir la deuxième app</string>
+    <string name="no_app_selected">Aucune app sélectionnée</string>
+    <string name="tap_to_choose">Touchez pour choisir une app</string>
+    <string name="move_divider">Déplacer le séparateur</string>
+    <string name="choose_primary_app">Choisir la première app</string>
+    <string name="choose_secondary_app">Choisir la deuxième app</string>
+    <string name="close">Fermer</string>
+    <string name="search_apps">Rechercher des apps</string>
+    <string name="no_matching_apps">Aucune app correspondante</string>
+    <string name="app_initial_fallback">A</string>
+    <string name="launch_started">Ouverture en écran partagé lancée</string>
+    <string name="error_loading_apps">Impossible de charger les apps installées.</string>
+    <string name="error_missing_primary">Choisissez la première app.</string>
+    <string name="error_missing_secondary">Choisissez la deuxième app.</string>
+    <string name="error_app_unavailable">Une app sélectionnée n\'est pas disponible.</string>
+    <string name="error_launch_failed">Impossible d\'ouvrir l\'écran partagé sur cet appareil.</string>
+</resources>
